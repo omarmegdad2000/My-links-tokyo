@@ -1,0 +1,223 @@
+/* استيراد خط عربي وإنجليزي أنيق */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Cairo', sans-serif;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+    color: #ffffff;
+}
+
+/* تنسيق فيديو الخلفية ليملأ الشاشة بالكامل */
+#bg-video {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    z-index: -2;
+    object-fit: cover;
+}
+
+/* طبقة التعتيم فوق الفيديو */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+}
+
+/* الحاوية الرئيسية وتوزيع العناصر عمودياً */
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 16px 20px;
+}
+
+/* القسم العلوي (الاسم وزر الصوت) */
+.profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.brand-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: #e0e0e0;
+    margin-top: 4px;
+    margin-bottom: 14px;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* تنسيق زر الصوت أسفل الاسم */
+.sound-btn {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.sound-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+/* حاوية الأزرار - تم توسيعها لتشبه عرض أزرار موقع ديانا */
+.links-wrapper {
+    width: 100%;
+    max-width: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: auto 0;
+}
+
+/* حجم وشكل زر الرابط المعدل ليشبه موقع ديانا */
+.link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    direction: ltr;
+    text-decoration: none;
+    color: #ffffff;
+    width: 100%;
+    min-height: 94px;
+    padding: 10px 22px 10px 12px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 6px 20px rgba(0, 14, 107, 1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.link-card:hover {
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 10px 25px rgba(0, 16, 95, 1);
+}
+
+/* الصورة الدائرية داخل الزر */
+.card-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    flex-shrink: 0;
+}
+
+/* النص والأيقونة داخل الزر */
+.card-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 6000;
+    font-size: 1rem;
+}
+
+.card-content i {
+    font-size: 1.4rem;
+}
+
+/* التدرجات اللونية الخاصة بكل منصة */
+.tiktok {
+    background: linear-gradient(90deg, #0b0b0c 0%, #1a1a1d 55%, #d62454 100%);
+}
+
+.telegram {
+    background: linear-gradient(90deg, #229ED9 0%, #34b7f1 100%);
+}
+
+.instagram {
+    background: linear-gradient(90deg, #f77737 0%, #e1306c 55%, #c13584 100%);
+}
+
+.whatsapp {
+    background: linear-gradient(90deg, #128C7E 0%, #25D366 100%);
+}
+
+.youtube {
+    background: linear-gradient(90deg, #181818 0%, #8b0000 55%, #FF0000 100%);
+}
+
+/* تذييل الصفحة */
+.footer {
+    text-align: center;
+    font-size: 0.72rem;
+    color: rgba(255, 255, 255, 0.75);
+    margin-top: 25px;
+    line-height: 1.5;
+}
+
+/* تكيف حجم الأزرار تلقائياً حسب الشاشة */
+@media (max-width: 380px) {
+    .link-card {
+        min-height: 56px;
+        padding: 8px 14px 8px 10px;
+        border-radius: 14px;
+    }
+    .card-avatar {
+        width: 40px;
+        height: 40px;
+    }
+    .card-content {
+        font-size: 0.9rem;
+        gap: 8px;
+    }
+    .card-content i {
+        font-size: 1.2rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .links-wrapper {
+        max-width: 720px;
+        gap: 16px;
+    }
+    .link-card {
+        min-height: 70px;
+        padding: 12px 26px 12px 14px;
+    }
+    .card-avatar {
+        width: 52px;
+        height: 52px;
+    }
+    .card-content {
+        font-size: 1.08rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .links-wrapper {
+        max-width: 760px;
+    }
+}

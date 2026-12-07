@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pablo Tokyo | بابلو توكيو</title>
+    
+    <!-- أيقونة التاج في شريط المتصفح العلوي (Favicon) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 576 512'><path fill='%23FFD700' d='M576 136c0 22.09-17.91 40-40 40c-.248 0-.4551-.1266-.7031-.1305l-50.52 277.9C482 468.9 468.8 480 453.3 480H122.7c-15.46 0-28.72-11.06-31.48-26.27L40.71 175.9C40.46 175.9 40.25 176 39.1 176c-22.09 0-40-17.91-40-40S17.91 96 39.1 96s40 17.91 40 40c0 8.998-3.521 16.89-8.537 23.57l89.63 71.7c15.91 12.73 39.5 7.544 48.61-10.68l57.6-115.2C255.1 98.34 247.1 86.34 247.1 72C247.1 49.91 265.9 32 288 32s39.1 17.91 39.1 40c0 14.34-7.963 26.34-19.3 33.4l57.6 115.2c9.111 18.22 32.71 23.4 48.61 10.68l89.63-71.7C499.5 152.9 496 144.1 496 136C496 113.9 513.9 96 536 96S576 113.9 576 136z'/></svg>">
+
+    <!-- استدعاء مكتبة الأيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- ربط ملف التنسيق الخارجي CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- فيديو الخلفية -->
+    <!-- ملاحظة: المتصفحات الحديثة تمنع تشغيل الصوت تلقائياً إلا بعد تفاعل المستخدم، لذا يبدأ الفيديو مكتوماً ويعمل الصوت بمجرد الضغط على الزر -->
+    <video autoplay loop muted playsinline id="bg-video">
+        <source src="video.mp4" type="video/mp4">
+        متصفحك لا يدعم تشغيل الفيديو.
+    </video>
+
+    <!-- طبقة تعتيم خفيفة فوق الفيديو لإبراز النصوص والأزرار -->
+    <div class="overlay"></div>
+
+    <!-- المحتوى الرئيسي للصفحة -->
+    <div class="container">
+        
+        <!-- القسم العلوي: الاسم + زر الصوت تحته -->
+        <header class="profile-header">
+            <h1 class="brand-name">Pablo Tokyo • بابلو توكيو</h1>
+            <p class="subtitle">My official links</p>
+            
+            <!-- زر التحكم بالصوت (موجود تحت الاسم في أعلى الشاشة) -->
+            <button id="mute-btn" class="sound-btn" aria-label="تشغيل أو كتم الصوت">
+                <i class="fas fa-volume-mute" id="sound-icon"></i>
+                <span id="sound-text">تشغيل الصوت</span>
+            </button>
+        </header>
+
+        <!-- قائمة أزرار الروابط -->
+        <main class="links-wrapper">
+            
+            <!-- 1. رابط إنستغرام -->
+            <a href="https://www.instagram.com/just_tokyo_0?gwpx=MXNmaHh3YnduZzJ0dQ==" target="_blank" class="link-card instagram">
+                <img src="avatar4.jpg" alt="Instagram" class="card-avatar">
+                <div class="card-content">
+                    <span>My Instagram account</span>
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </a>
+
+            <!-- 2. رابط واتساب -->
+            <a href="https://wa.me/972567775745?s=t" target="_blank" class="link-card whatsapp">
+                <img src="avatar2.jpg" alt="WhatsApp" class="card-avatar">
+                <div class="card-content">
+                    <span>My WhatsApp account</span>
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+            </a>
+
+            <!-- 3. رابط تيليجرام -->
+            <a href="https://t.me/herepablo" target="_blank" class="link-card telegram">
+                <img src="avatar3.jpg" alt="Telegram" class="card-avatar">
+                <div class="card-content">
+                    <span>My Telegram channel</span>
+                    <i class="fab fa-telegram-plane"></i>
+                </div>
+            </a>
+
+            <!-- 4. رابط تيك توك -->
+            <a href="https://www.tiktok.com/@tokyo_3asyf?_r=1&_t=ZS-9C1qdRdfR5A" target="_blank" class="link-card tiktok">
+                <img src="avatar4.jpg" alt="TikTok" class="card-avatar">
+                <div class="card-content">
+                    <span>My TikTok account</span>
+                    <i class="fab fa-tiktok"></i>
+                </div>
+            </a>
+
+            <!-- 5. رابط يوتيوب -->
+            <a href="https://youtube.com/@lr-tokyo?si=LvohQaGlrCmVZ6Xu" target="_blank" class="link-card youtube">
+                <img src="avatar3.jpg" alt="YouTube" class="card-avatar">
+                <div class="card-content">
+                    <span>My YouTube channel</span>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </a>
+
+        </main>
+
+        <!-- تذييل الصفحة (حقوق النشر) -->
+        <footer class="footer">
+            <p>All Rights Reserved © 2026 — Pablo Tokyo | جميع الحقوق محفوظة © 2026 — بابلو توكيو</p>
+        </footer>
+
+    </div>
+
+    <!-- كود جافاسكريبت بسيط لتشغيل/كتم صوت الفيديو -->
+    <script>
+        const video = document.getElementById('bg-video');
+        const muteBtn = document.getElementById('mute-btn');
+        const soundIcon = document.getElementById('sound-icon');
+        const soundText = document.getElementById('sound-text');
+
+        muteBtn.addEventListener('click', () => {
+            if (video.muted) {
+                video.muted = false;
+                soundIcon.classList.remove('fa-volume-mute');
+                soundIcon.classList.add('fa-volume-up');
+                soundText.textContent = 'كتم الصوت';
+            } else {
+                video.muted = true;
+                soundIcon.classList.remove('fa-volume-up');
+                soundIcon.classList.add('fa-volume-mute');
+                soundText.textContent = 'تشغيل الصوت';
+            }
+        });
+    </script>
+</body>
+</html>
